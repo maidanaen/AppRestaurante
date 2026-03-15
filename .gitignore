@@ -1,0 +1,43 @@
+# .gitignore for ASP.NET Core and Next.js
+
+# IDEs
+.visualstudio
+.vscode/
+*.swp
+*.swo
+.idea/
+*.sln.dotSettings.user
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Next.js
+node_modules/
+.next/
+out/
+build/
+.env*.local
+.vercel
+*.tsbuildinfo
+
+# ASP.NET Core
+bin/
+obj/
+publish/
+appsettings.Development.json
+appsettings.Local.json
+*.user
+*.userosscache
+*.sln.docstates
+_ReSharper.Caches/
+
+# Testing
+TestResults/
+coverage/
+
+# Databases
+*.db
+*.db-journal
+*.sqlite
