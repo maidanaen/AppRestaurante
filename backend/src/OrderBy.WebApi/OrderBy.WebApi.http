@@ -1,0 +1,6 @@
+@OrderBy.WebApi_HostAddress = http://localhost:5003
+
+GET {{OrderBy.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
